@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Voz a Contactos</string>
+    <string name="home_title">Crear contacto por voz</string>
+    <string name="start_listening">Hablar ahora</string>
+    <string name="listening">Escuchando…</string>
+    <string name="stop_listening">Detener</string>
+    <string name="save_contact">Guardar contacto</string>
+    <string name="settings">Configuración</string>
+    <string name="history">Historial</string>
+    <string name="help">Ayuda</string>
+    <string name="permissions_title">Permisos requeridos</string>
+    <string name="onboarding_title">Bienvenido a Voz a Contactos</string>
+    <string name="duplicate_title">Posible duplicado detectado</string>
+</resources>
